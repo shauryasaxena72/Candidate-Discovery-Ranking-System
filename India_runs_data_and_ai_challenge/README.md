@@ -1,4 +1,4 @@
-# India Runs Data & AI Challenge - Intelligent Candidate Ranking Solution
+# Intelligent Candidate Ranking Solution
 
 ## Executive Summary
 
